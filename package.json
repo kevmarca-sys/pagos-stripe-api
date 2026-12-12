@@ -1,0 +1,37 @@
+{
+  "name": "pagos-stripe-api",
+  "version": "1.0.0",
+  "description": "Tienda online con pagos reales usando Stripe Checkout y webhooks, en Node.js, Express y PostgreSQL",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "db:setup": "node scripts/setup-db.js"
+  },
+  "keywords": [
+    "express",
+    "stripe",
+    "pagos",
+    "webhooks",
+    "checkout",
+    "postgresql"
+  ],
+  "author": "Kevin Marca",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "helmet": "^9.0.0",
+    "morgan": "^1.12.1",
+    "pg": "^8.23.1",
+    "stripe": "^23.3.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

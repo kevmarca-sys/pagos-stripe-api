@@ -1,0 +1,30 @@
+* { box-sizing: border-box; margin: 0; }
+body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #f6f7fb; color: #1d1d27; line-height: 1.5; }
+header { background: #1d1d27; color: #fff; padding: 20px 24px; }
+header h1 { font-size: 1.3rem; }
+header p { opacity: .7; font-size: .9rem; }
+main { max-width: 1000px; margin: 24px auto; padding: 0 16px; display: grid; grid-template-columns: 1fr 320px; gap: 24px; }
+@media (max-width: 760px) { main { grid-template-columns: 1fr; } }
+.productos { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; }
+.card { background: #fff; border-radius: 12px; padding: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.08); display: flex; flex-direction: column; gap: 6px; }
+.card .emoji { font-size: 2.2rem; }
+.card h3 { font-size: 1rem; }
+.card p { font-size: .85rem; color: #666; flex: 1; }
+.precio { font-weight: 700; font-size: 1.1rem; }
+.stock { font-size: .8rem; color: #888; }
+button { border: 0; border-radius: 8px; padding: 10px 14px; font-weight: 600; cursor: pointer; background: #635bff; color: #fff; }
+button:disabled { background: #c7c7d1; cursor: not-allowed; }
+button.secundario { background: #eee; color: #333; padding: 4px 10px; }
+aside { background: #fff; border-radius: 12px; padding: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.08); height: fit-content; position: sticky; top: 16px; }
+aside h2 { font-size: 1.1rem; margin-bottom: 12px; }
+.linea { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 6px 0; border-bottom: 1px solid #f0f0f0; font-size: .9rem; }
+.total { display: flex; justify-content: space-between; font-weight: 700; margin: 12px 0; font-size: 1.1rem; }
+input { width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 8px; margin-bottom: 10px; font-size: .95rem; }
+aside button { width: 100%; }
+.mensaje { margin-top: 10px; font-size: .85rem; }
+.error { color: #c0392b; }
+.aviso { background: #fff7e0; border: 1px solid #f5d77a; padding: 10px 14px; border-radius: 8px; margin: 16px auto 0; max-width: 968px; font-size: .9rem; }
+.centro { max-width: 520px; margin: 48px auto; background: #fff; border-radius: 12px; padding: 32px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.centro h2 { margin-bottom: 8px; }
+.centro ul { list-style: none; padding: 0; margin: 16px 0; text-align: left; }
+.centro a { color: #635bff; }

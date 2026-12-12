@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda · Pagos con Stripe</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <h1>🛒 Tienda MARCATECH</h1>
+    <p>Demo de pagos con Stripe · usa la tarjeta de prueba 4242 4242 4242 4242</p>
+  </header>
+
+  <div id="aviso" class="aviso" hidden>El pago fue cancelado. Tu carrito sigue aquí.</div>
+
+  <main>
+    <section id="productos" class="productos"></section>
+
+    <aside>
+      <h2>Tu carrito</h2>
+      <div id="carrito"><p class="stock">Todavía no agregas productos.</p></div>
+      <div class="total"><span>Total</span><span id="total">$0.00</span></div>
+      <input id="email" type="email" placeholder="tu@email.com" autocomplete="email">
+      <button id="pagar" disabled>Pagar con Stripe</button>
+      <p id="mensaje" class="mensaje"></p>
+    </aside>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
